@@ -26,17 +26,17 @@
 ![09 Create User Pool-6c](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/82406b52-08b8-4752-a3d8-18f2e48000db)
 
 ## App Client
-### Copy App Client ID and Secret
+### Copy Client ID and Client Secret
 ![10 Copy App Client Information](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/2891251a-ee3f-489b-a46e-a6350508b672)
 
-### Edit App Client Hosted UI, replace Phone scope with Profile scope
+### Edit App Client Hosted UI. OpenID Connect scopes - select Profile
 ![11 App Client Hosted UI](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/aacb01b8-26e0-458c-9c8c-895fde5bdedd)
 
 ## Create User
 ![12 Create User](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/319dab1e-bc03-4fee-a83f-13191e20f025)
 
 ## iDempiere SSO Configuration
-### Discovery URL - https://cognito-idp.[region].amazonaws.com/[userPoolId]/.well-known/openid-configuration
+### Application Discovery URI format - https://cognito-idp.[region].amazonaws.com/[userPoolId]/.well-known/openid-configuration
 ![13 iDempiere SSO Configuration](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/54c7641c-4918-4382-a44f-8bcde554f324)
 
 ## Caveat
