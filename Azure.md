@@ -18,7 +18,7 @@
 ![06 Create client secret](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/1216d828-9f4f-4f69-bf5f-3c2c2e0deb64)
 
 ### Copy client value (not client secret) for Application Secret Key
-![07 Copy client secret value](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/c2b357f2-bf83-45fa-b61f-2d092086df69)
+![07 Copy Client Secret Value](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/43a063ff-ea0e-47bf-9eb3-5d2aa21ad0b4)
 
 ## iDempiere SSO Configuration
 ![08 iDempiere SSO Configuration](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/a028eada-a665-44d6-8844-b3af41e54563)
