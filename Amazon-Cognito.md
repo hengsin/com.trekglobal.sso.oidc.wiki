@@ -1,0 +1,35 @@
+# Setup for Amazon Cognito
+
+## Create User Pool
+![01 Create User Pool](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/24f8b786-69a5-4972-be07-eced655d0e6d)
+
+![02 Create User Pool-1](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/9bc2d35d-77b2-472c-9db8-da7ebe02bbb3)
+
+![03 Create User Pool-2](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/d2ff0bb2-77f0-41b3-a8df-f3555d5809c7)
+
+![04 Create User Pool-3](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/3becf223-9b58-44a8-85f7-3bf17b07bd24)
+
+![05 Create User Pool-4](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/7ac689a0-3cec-4f2d-9cf3-83ebd0f294fe)
+
+![06 Create User Pool-5](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/ce22fa90-2d91-4034-a273-05b617d9669c)
+
+![07 Create User Pool-6a](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/5605de13-cb4b-4f47-b3b4-a3bd5a41fe5f)
+
+![08 Create User Pool-6b](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/9810d423-4f3c-4ff6-8af9-2f5408d985c1)
+
+![09 Create User Pool-6c](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/82406b52-08b8-4752-a3d8-18f2e48000db)
+
+## Copy App Client ID and Secret
+![10 App Client Information](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/b669f7a8-706d-4b0a-8af4-7bb90dddfa9c)
+
+## Edit App Client Hosted UI, replace Phone scope with Profile scope
+![11 App Client Hosted UI](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/aacb01b8-26e0-458c-9c8c-895fde5bdedd)
+
+## Create User
+![12 Create User](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/319dab1e-bc03-4fee-a83f-13191e20f025)
+
+## iDempiere SSO Configuration
+![13 iDempiere SSO Configuration](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/54c7641c-4918-4382-a44f-8bcde554f324)
+
+## Caveat
+* Need to close browser to login with different Amazon Cognito user pool account
