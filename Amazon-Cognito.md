@@ -5,7 +5,7 @@
 
 ![02 Create User Pool Step 1](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/e5280ad9-f622-4248-a59a-e6e5c550182b)
 
-![03 Create User Pool-2](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/d2ff0bb2-77f0-41b3-a8df-f3555d5809c7)
+![03 Create User Pool Step 2](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/3b0d2627-e932-4b59-abe7-b0f2a4f3c240)
 
 ![04 Create User Pool-3](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/3becf223-9b58-44a8-85f7-3bf17b07bd24)
 
