@@ -6,10 +6,13 @@
 ## OAuth consent Screen
 ![02 OAuth consent-1](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/75808b26-513d-4b96-a660-98aaec3dd247)
 
+### Step 1
 ![03 OAuth consent-2](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/3a2cb9df-40dc-430d-b0ff-cc32d38b0485)
 
+### Step 2. Select email, profile and openid scope
 ![04 OAuth consent-3](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/133c0a90-de04-4bb8-8b71-cfac2b01a522)
 
+### Step 3. Add users
 ![05 OAuth consent-4](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/9db36b71-2360-41c6-b7ae-d93e4e78b129)
 
 ## Create OAuth client ID credential
