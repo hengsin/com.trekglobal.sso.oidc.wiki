@@ -29,7 +29,7 @@
 ![12 Create User](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/319dab1e-bc03-4fee-a83f-13191e20f025)
 
 ## iDempiere SSO Configuration
-### https://cognito-idp.[region].amazonaws.com/[userPoolId]/.well-known/openid-configuration
+### Discovery URL - https://cognito-idp.[region].amazonaws.com/[userPoolId]/.well-known/openid-configuration
 ![13 iDempiere SSO Configuration](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/54c7641c-4918-4382-a44f-8bcde554f324)
 
 ## Caveat
