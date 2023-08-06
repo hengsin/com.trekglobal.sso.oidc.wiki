@@ -20,7 +20,7 @@
 ![09 Create User Pool-6c](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/82406b52-08b8-4752-a3d8-18f2e48000db)
 
 ## Copy App Client ID and Secret
-![10 App Client Information](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/b669f7a8-706d-4b0a-8af4-7bb90dddfa9c)
+![10 App Client Information](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/5543f6c2-ed98-4797-a188-85c32d06bfc6)
 
 ## Edit App Client Hosted UI, replace Phone scope with Profile scope
 ![11 App Client Hosted UI](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/aacb01b8-26e0-458c-9c8c-895fde5bdedd)
