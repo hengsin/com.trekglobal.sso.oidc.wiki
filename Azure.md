@@ -20,3 +20,5 @@
 ## iDempiere SSO Configuration
 ![08 iDempiere SSO Configuration](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/a028eada-a665-44d6-8844-b3af41e54563)
 
+## Note
+### For testing, you can join https://developer.microsoft.com/en-us/microsoft-365/dev-program
