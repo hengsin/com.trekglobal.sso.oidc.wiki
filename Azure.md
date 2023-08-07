@@ -5,8 +5,7 @@
 ## App Registrations > Overview > Endpoints
 ![03 Application Client ID and Endpoints](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/faa5f8d0-f433-4129-b649-ce8c2b537357)
 
-### Copy OpenID Connect metadata document URI for Application Discovery URI
-### Copy Application (client) ID
+### Copy OpenID Connect metadata document URI for Application Discovery URI and Application (client) ID for Application Client ID.
 ![04 OpenID Connect metadata document URL](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/cd81d871-84b8-40a3-a2a8-d5b917e19fa9)
 
 ## App Registrations > Authentication > Redirect URIs
