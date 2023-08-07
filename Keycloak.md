@@ -1,7 +1,7 @@
 # Setup for Keycloak
 
 ## Create Client
-### Step 1. General Settings.
+### Step 1. Client type and Client ID.
 ![Keycloak Create Client-1](https://github.com/hengsin/com.trekglobal.sso.oidc/assets/152246/433646e3-c730-44d4-a126-4584f4e59651)
 
 ### Step 2. Turn on Client authentication and Authorization.
